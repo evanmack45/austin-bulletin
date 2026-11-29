@@ -1724,5 +1724,153 @@
         ]
       }
     ]
+  },
+  "2026-11-29": {
+    "cards": [
+      {
+        "id": "house-permits",
+        "lead": true,
+        "section": "news",
+        "label": "Bulletin original",
+        "bignum": "1,845",
+        "qualifier": "new-house permits, Jan. to Oct.",
+        "headline": "New-house permits rise for a third straight year",
+        "deck": "The City issued 1,845 new-house permits from January through October, up 5.9% from 1,743 a year earlier.",
+        "summary": "Permits bottomed out at 1,348 in 2023 and have risen each year since. That's still 44% below 2019.",
+        "showSummary": true,
+        "sourceLine": true,
+        "chartKicker": "New-house permits, January through October",
+        "chartTitle": "New-house permits, January through October",
+        "chartAlt": "Bar chart: new single-family house permits issued by the City of Austin from January through October: 3,295 in 2019, 2,898 in 2020, 3,292 in 2021, 2,692 in 2022, 1,348 in 2023, 1,497 in 2024, 1,743 in 2025 and 1,845 in 2026.",
+        "bars": [
+          {
+            "label": "2019",
+            "value": "3,295",
+            "p": 100.0
+          },
+          {
+            "label": "2020",
+            "value": "2,898",
+            "p": 88.0
+          },
+          {
+            "label": "2021",
+            "value": "3,292",
+            "p": 99.9
+          },
+          {
+            "label": "2022",
+            "value": "2,692",
+            "p": 81.7
+          },
+          {
+            "label": "2023",
+            "value": "1,348",
+            "p": 40.9
+          },
+          {
+            "label": "2024",
+            "value": "1,497",
+            "p": 45.4
+          },
+          {
+            "label": "2025",
+            "value": "1,743",
+            "p": 52.9
+          },
+          {
+            "label": "2026",
+            "value": "1,845",
+            "p": 56.0,
+            "hi": true
+          }
+        ],
+        "method": [
+          "These are City of Austin building permits for new single-family houses (permit class R-101, work class New), counted by the date the permit was issued, Jan. 1 through Oct. 31 of each year. Duplexes, accessory units and other residential structures are not included.",
+          "Source: City of Austin, Issued Construction Permits (3syk-w9eu), as of Nov. 29, 2026."
+        ],
+        "sources": [
+          {
+            "label": "City data",
+            "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?$query=SELECT%20date_extract_y%28issue_date%29%20AS%20year%2C%20count%28%2A%29%20AS%20n%20WHERE%20permit_class%3D%22R-%20101%20Single%20Family%20Houses%22%20AND%20work_class%3D%22New%22%20AND%20permittype%3D%22BP%22%20AND%20issue_date%20%3E%3D%20%222019-01-01T00%3A00%3A00%22%20AND%20date_extract_m%28issue_date%29%20%3C%3D%2010%20GROUP%20BY%20year%20ORDER%20BY%20year"
+          }
+        ]
+      },
+      {
+        "id": "i35-slaughter-fatal-crash",
+        "section": "news",
+        "icon": "car",
+        "headline": "Fatal crash closed northbound I-35 at Slaughter",
+        "summary": "Police said a two-vehicle crash around 10:25 a.m. Saturday killed at least one person. All northbound lanes closed for hours.",
+        "sources": [
+          {
+            "label": "KXAN",
+            "url": "https://www.kxan.com/traffic/serious-injuries-reported-in-i-35-crash-near-slaughter-lane/"
+          }
+        ]
+      },
+      {
+        "id": "wells-branch-murder-charge",
+        "section": "news",
+        "icon": "shield",
+        "headline": "Man charged with murder after Wells Branch shooting",
+        "summary": "A woman, 20, was shot Friday night at an apartment off Wells Branch Parkway and died. Deputies arrested a 22-year-old.",
+        "signupBreak": true,
+        "sources": [
+          {
+            "label": "FOX 7",
+            "url": "https://www.fox7austin.com/news/man-arrested-murder-20-year-old-woman-travis-county-apartment-complex-deputies"
+          }
+        ]
+      },
+      {
+        "id": "runoff-early-voting-starts",
+        "section": "notices",
+        "icon": "ballot",
+        "topic": "Dec. 12 runoff",
+        "headline": "Runoff early voting starts Monday",
+        "summary": "Any Travis County site, Nov. 30 to Dec. 8, 7 a.m. to 7 p.m. Mail ballot applications due Dec. 1.",
+        "sources": [
+          {
+            "label": "Travis County Clerk",
+            "url": "https://votetravis.gov/current-election-information/current-election/"
+          }
+        ]
+      },
+      {
+        "id": "zilker-tree-60th",
+        "section": "good",
+        "icon": "tree",
+        "glyph": {
+          "value": "60th",
+          "qualifier": "Zilker tree season"
+        },
+        "headline": "The Zilker tree lights up tonight",
+        "summary": "Free music at 5:15 p.m., lighting at 6. Then it's lit 6 to 10 p.m. nightly through Jan. 1.",
+        "sources": [
+          {
+            "label": "Austin Parks",
+            "url": "https://www.austintexas.gov/parks/programs/zilker-holiday-tree"
+          }
+        ]
+      },
+      {
+        "id": "windy-then-warmer",
+        "section": "good",
+        "icon": "sun",
+        "glyph": {
+          "value": "62°",
+          "qualifier": "Sunday high"
+        },
+        "headline": "Windy today, back in the 70s by Tuesday",
+        "summary": "Gusts to 35 mph until the wind advisory ends at 2 p.m. Then 64 Monday and 74 Tuesday.",
+        "sources": [
+          {
+            "label": "NWS forecast",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
+          }
+        ]
+      }
+    ]
   }
 }
