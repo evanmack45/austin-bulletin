@@ -26,7 +26,8 @@ of them on `main` fails a workflow and emails Evan. If one of them needs a
 change, write the request in `docs/owner-notes.md` under "Rule change
 requests".
 
-Two contracts the heartbeat depends on. Every Bulletin page keeps
+Two contracts a daily freshness check depended on until 2026-12-22. Keep
+them, so that it can come back. Every Bulletin page keeps
 `<meta name="edition-date" content="YYYY-MM-DD">` for the newest edition.
 The tracker footer keeps the text `Site built <Weekday>, <Month D, YYYY>`.
 
