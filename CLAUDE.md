@@ -39,8 +39,8 @@ node scripts/alert.mjs "reason"   # open an ALERT issue for Evan
 - Deploy: a push to `main` runs `.github/workflows/deploy.yml` to GitHub
   Pages at https://theaustinbulletin.com. `ci.yml` runs build and check on
   pull requests for the bulletins the PR touches, with `--no-links`.
-- `heartbeat.yml` checks both live sites every morning from outside Claude
-  and fails loudly if a site is stale or down.
+- `heartbeat.yml` checks both live sites every hour from outside Claude and
+  fails loudly if one is down. It does not check for a new edition.
 - Gather identifies as `TheAustinBulletin/1.0 (+https://theaustinbulletin.com)`.
   KXAN and Austin Current come through their WordPress APIs. KVUE's RSS is
   a tip sheet. Read `PIPELINE.md` Step 1 for every source's known failure.
