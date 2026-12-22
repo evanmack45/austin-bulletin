@@ -1,7 +1,15 @@
 name: Deploy to GitHub Pages
 on:
+  workflow_dispatch:
   push:
     branches: [main]
+    # The build reads none of these files. A change to only these cannot
+    # change the site, so it does not publish it again.
+    paths-ignore:
+      - "*.md"
+      - "docs/**"
+      - "tests/**"
+      - ".github/**"
 permissions:
   contents: read
   pages: write

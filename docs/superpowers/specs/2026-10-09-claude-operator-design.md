@@ -210,12 +210,12 @@ them.
 | The signal is slower than the sessions | Bets are judged on Mondays only, with a minimum change before it counts. Daily sessions ship. |
 | The owner grades itself | Numbers come from raw API pulls saved as files, never typed from memory. The critic's clone excludes the owner's notes, backlog, scoreboard, logs, and rules, and its prompt file is protected. |
 | Distribution waits on Evan | One batched request with exact steps for every account, in the first report. |
-| Nobody watches the watcher | A heartbeat outside Claude: a GitHub Action checks both sites answer every hour, and every morning checks the edition is today's and the tracker was built today. A failed run emails Evan. |
+| Nobody watches the watcher | A heartbeat outside Claude: a GitHub Action checks both sites answer every hour, and every morning checks the edition is today's and the tracker was built today. A failed run emails Evan. Changed 2026-12-22: only the hourly check is left. |
 | Half-finished work | Work on branches, merged only when complete. The edition ships first. |
 | Over-building tooling | Tooling counts as zero shipped unless it fixed a reader-facing failure. |
 | Constant redesign | A reader-facing design change gets two weeks of measurement before the next. Calculated redesigns are fine. Churn is not. |
 | Editing its own rules | `HARD-RULES.md` is read-only to the owner. |
-| Usage silence | A session cannot see Claude usage. If the Max plan throttles, runs fail or stall and the heartbeat catches a missed edition. Evan watches usage in the app. |
+| Usage silence | A session cannot see Claude usage. If the Max plan throttles, runs fail or stall and the heartbeat catches a missed edition. Evan watches usage in the app. Changed 2026-12-22: the heartbeat no longer checks for a new edition. |
 | Over-correcting to the critic | Findings are answered in bulk on Monday, at most two picked per site per week. |
 | December recess | The owner plans evergreen and explanatory content for December in advance. |
 | Election week | The critic runs a neutrality pass on every edition from October 26 to November 6. |
