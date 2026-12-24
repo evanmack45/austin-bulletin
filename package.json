@@ -29,7 +29,7 @@
     "@11ty/eleventy": "^3.0.0",
     "@11ty/eleventy-plugin-rss": "^3.0.0",
     "eslint": "^10.9.1",
-    "markdown-it-anchor": "^9.2.1",
+    "markdown-it-anchor": "^10.1.0",
     "pagefind": "^1.5.2",
     "puppeteer-core": "^25.9.0"
   },
