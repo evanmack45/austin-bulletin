@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-30T18:58:14.609Z",
+  "fetched_at": "2026-12-31T19:26:27.007Z",
   "timezone": "America/Chicago",
   "day_basis": "America/Chicago calendar day, summed from Cloudflare UTC hour buckets",
   "window": {
-    "start": "2026-12-24",
-    "end": "2026-12-30",
+    "start": "2026-12-25",
+    "end": "2026-12-31",
     "days": 7
   },
   "sample_interval_note": "Pageviews are the GraphQL count and visits are sum.visits for human pageloads (bot 0). Cloudflare returns UTC hour buckets; each date here is an America/Chicago calendar day, the sum of the hours that fall in it. sampleInterval is the largest of Cloudflare's hourly sampling intervals that day: 1 means no hour was sampled down, and a higher number means the figure is an estimate at that granularity. \"no rows\" means Cloudflare returned nothing for that day. Visits and pageviews are stored as the API returned them.",
@@ -15,12 +15,6 @@
       "host": "theaustinbulletin.com",
       "siteTag": "f715e3efc034482ea16a102bcb2c2d36",
       "days": [
-        {
-          "date": "2026-12-24",
-          "visits": 5,
-          "pageviews": 5,
-          "sampleInterval": 1
-        },
         {
           "date": "2026-12-25",
           "visits": 8,
@@ -53,14 +47,20 @@
         },
         {
           "date": "2026-12-30",
-          "visits": 3,
-          "pageviews": 3,
+          "visits": 6,
+          "pageviews": 6,
+          "sampleInterval": 1
+        },
+        {
+          "date": "2026-12-31",
+          "visits": 1,
+          "pageviews": 1,
           "sampleInterval": 1
         }
       ],
       "totals": {
-        "visits": 26,
-        "pageviews": 26
+        "visits": 25,
+        "pageviews": 25
       }
     },
     {
@@ -69,12 +69,6 @@
       "host": "yallcityhall.org",
       "siteTag": "7344ab7bea3140de8c29211155de95fc",
       "days": [
-        {
-          "date": "2026-12-24",
-          "visits": 2,
-          "pageviews": 2,
-          "sampleInterval": 1
-        },
         {
           "date": "2026-12-25",
           "visits": 6,
@@ -107,14 +101,20 @@
         },
         {
           "date": "2026-12-30",
-          "visits": 4,
-          "pageviews": 4,
+          "visits": 6,
+          "pageviews": 6,
+          "sampleInterval": 1
+        },
+        {
+          "date": "2026-12-31",
+          "visits": 3,
+          "pageviews": 3,
           "sampleInterval": 1
         }
       ],
       "totals": {
-        "visits": 53,
-        "pageviews": 54
+        "visits": 56,
+        "pageviews": 57
       }
     }
   ]
